@@ -16,6 +16,26 @@
   },
   "results": [
     {
+      "model": "Droid",
+      "organization": "Open source",
+      "date": "2026-12-26",
+      "link": "https://getdroid.app",
+      "category": "Agentic",
+      "model_type": "Agentic Framework",
+      "max_steps": 50,
+      "runs": 1,
+      "overall": 71.9,
+      "general": 83.3,
+      "personalized": 53.5,
+      "proactive": 89.1,
+      "general_tasks": 42,
+      "personalized_tasks": 86,
+      "proactive_tasks": 64,
+      "general_successes": 35,
+      "personalized_successes": 46,
+      "proactive_successes": 57
+    },
+    {
       "model": "Claude Sonnet 4.6",
       "organization": "Anthropic",
       "date": "2026-04-03",
